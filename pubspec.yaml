@@ -1,0 +1,38 @@
+name: yemen_insurance
+description: تطبيق التأمين اليمني
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # المكتبات الأساسية
+  cupertino_icons: ^1.0.8
+
+  # مكتبات إضافية
+  image_picker: ^1.0.4      # لاختيار الصور
+  url_launcher: ^6.2.1      # لفتح الروابط والاتصالات
+  http: ^1.1.0              # للتواصل مع API
+  shared_preferences: ^2.2.1 # للتخزين المحلي
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # إزالة جميع assets للبدء
+  # assets:
+  #   - assets/images/
+
+  # استخدام الخطوط الافتراضية
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
